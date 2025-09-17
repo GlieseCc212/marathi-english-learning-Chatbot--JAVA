@@ -1,0 +1,17 @@
+com\englishlearning\controller\PracticePhrase.class
+com\englishlearning\model\PracticedPhrase.class
+com\englishlearning\repository\PracticedPhraseRepository.class
+com\englishlearning\EnglishLearningAppApplication.class
+com\englishlearning\model\AccentPracticeResult.class
+com\englishlearning\repository\ProgressRepository.class
+com\englishlearning\controller\OpenAIController.class
+com\englishlearning\repository\AccentPracticeRepository.class
+com\englishlearning\controller\GrammarController.class
+com\englishlearning\config\AppConfig.class
+com\englishlearning\controller\ProgressController.class
+com\englishlearning\controller\AccentCheckRequest.class
+com\englishlearning\service\OpenAIService.class
+com\englishlearning\service\ProgressService.class
+com\englishlearning\handler\ChatHandler.class
+com\englishlearning\model\Progress.class
+com\englishlearning\controller\AccentController.class
